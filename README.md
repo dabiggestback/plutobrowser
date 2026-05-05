@@ -125,5 +125,5 @@ MIT — do whatever you want with it.
 
 ---
 
-<p align="center">Made with 💙 — Pluto Browser 0.1 Beta</p>
-HEREDOC
+<p align="center">Made by AJ with 💙 — Pluto Browser 0.1 Beta</p>
+
